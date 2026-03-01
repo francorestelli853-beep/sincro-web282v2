@@ -1,0 +1,168 @@
+/* logo-cloud.css */
+.logo-cloud-container {
+    position: relative;
+    overflow: hidden;
+    padding: 6rem 0;
+    width: 100%;
+    mask-image: linear-gradient(to bottom, transparent 0%, black 15%, black 85%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 15%, black 85%, transparent 100%);
+}
+
+.logo-cloud-glow {
+    position: absolute;
+    top: -20%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100vmin;
+    height: 100vmin;
+    background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.06), transparent 70%);
+    border-radius: 50%;
+    filter: blur(60px);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.logo-cloud-content {
+    position: relative;
+    z-index: 10;
+}
+
+/* Typography */
+.logo-cloud-title {
+    font-size: 1.5rem;
+    line-height: 1.3;
+    text-align: center;
+    color: #999;
+    padding: 0 1rem;
+    margin-bottom: 3rem;
+}
+
+.logo-cloud-title strong {
+    display: block;
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 600;
+    margin-top: 0.25rem;
+}
+
+/* Carousel */
+.logo-carousel {
+    width: 100%;
+    overflow: hidden;
+    user-select: none;
+    mask-image: linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%);
+}
+
+.logo-carousel-track {
+    display: flex;
+    align-items: center;
+    animation: logo-scroll 30s linear infinite;
+    width: max-content;
+}
+
+@keyframes logo-scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* ALL logo items: same fixed box, same visual height */
+.logo-item {
+    flex: 0 0 auto;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 2.5rem;
+    transition: transform 0.3s ease;
+}
+
+.logo-item:hover {
+    transform: scale(1.08);
+}
+
+/* Wordmark logos — fixed 24px height for all */
+.logo-item img {
+    height: 24px;
+    width: auto;
+    object-fit: contain;
+    filter: brightness(0) invert(1) opacity(0.45);
+    transition: filter 0.3s ease;
+}
+
+.logo-item:hover img {
+    filter: brightness(0) invert(1) opacity(0.9);
+}
+
+/* Icon + text variant (Google, GitHub, Stripe, Notion, AWS) */
+.logo-item--icon {
+    gap: 0.45rem;
+}
+
+.logo-item--icon img {
+    height: 24px;
+    width: 24px;
+    flex-shrink: 0;
+}
+
+.logo-item--icon span {
+    color: white;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    white-space: nowrap;
+    opacity: 0.45;
+    transition: opacity 0.3s ease;
+}
+
+.logo-item--icon:hover span {
+    opacity: 0.9;
+}
+
+/* Divider lines */
+.masked-line {
+    width: 100%;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.1);
+    mask-image: linear-gradient(to right, transparent, black, transparent);
+    -webkit-mask-image: linear-gradient(to right, transparent, black, transparent);
+}
+
+@media (max-width: 640px) {
+    .logo-cloud-container {
+        padding: 4rem 0;
+    }
+
+    .logo-cloud-title {
+        font-size: 1.15rem;
+    }
+
+    .logo-cloud-title strong {
+        font-size: 1.35rem;
+    }
+
+    .logo-item {
+        height: 28px;
+        margin: 0 1.5rem;
+    }
+
+    .logo-item img {
+        height: 18px;
+    }
+
+    .logo-item--icon img {
+        height: 18px;
+        width: 18px;
+    }
+
+    .logo-item--icon span {
+        font-size: 1.05rem;
+    }
+}

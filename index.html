@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sincro AI | We Automate Your Business With AI</title>
+    <meta name="description" content="Custom websites, AI chatbots, and smart automations for local businesses.">
+    <link rel="icon" type="image/svg+xml" href="sincro_s_clean.svg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'sincro-gray': '#f5f5f7',
+                        'sincro-dark': '#1d1d1f',
+                        'sincro-light': '#fbfbfd',
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="loading-screen.css">
+    <link rel="stylesheet" href="detailed-sections.css">
+    <link rel="stylesheet" href="enhanced-previews.css">
+    <link rel="stylesheet" href="use-cases.css">
+    <link rel="stylesheet" href="tech-scroller.css">
+    <link rel="stylesheet" href="performance-metrics.css">
+    <link rel="stylesheet" href="logo-cloud.css">
+    <link rel="stylesheet" href="wa-chat-charts.css">
+    <link rel="stylesheet" href="n8n-chat.css">
+
+    <!-- Spline Runtime -->
+    <script type="module" src="https://unpkg.com/@splinetool/runtime@1.0.0/build/runtime.js" defer></script>
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.58/build/spline-viewer.js" defer></script>
+</head>
+
+<body class="bg-[#0a0a0a] text-white font-sans antialiased">
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-logo-text">Sincro<span style="color: #4F8EF7">AI</span></div>
+            <p class="loading-welcome">Welcome to the future of automation</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-black/50 backdrop-blur-xl border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="#" class="text-2xl font-semibold tracking-tight text-white">Sincro<span class="font-light"
+                        style="color: #4F8EF7">AI</span></a>
+                <div class="flex items-center gap-4 md:gap-8">
+                    <a href="#hero" class="text-xs md:text-sm text-gray-400 hover:text-white transition-colors">Home</a>
+                    <a href="#servicios"
+                        class="text-xs md:text-sm text-gray-400 hover:text-white transition-colors">Services</a>
+                    <a href="#demos"
+                        class="text-xs md:text-sm text-gray-400 hover:text-white transition-colors">Demos</a>
+                    <a href="#pricing"
+                        class="text-xs md:text-sm text-gray-400 hover:text-white transition-colors">Pricing</a>
+                    <a href="#contacto"
+                        class="text-xs md:text-sm text-gray-400 hover:text-white transition-colors">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+        <!-- 3D Robot Background - SPLINE (Fullscreen) -->
+        <div id="robot-container" class="robot-3d-container">
+            <iframe src='https://my.spline.design/3drobotheadtrackingmouse-aCPOPLeX34hbaD7nP9ZwLIdj/' frameborder='0'
+                width='100%' height='100%' allow="autoplay; fullscreen; xr-spatial-tracking" loading="lazy">
+            </iframe>
+        </div>
+
+        <!-- Content Layer - Centered Layout -->
+        <div class="hero-content-wrapper !flex-col !items-center !text-center !justify-center"
+            style="min-height: 80vh;">
+            <div
+                class="max-w-4xl mx-auto flex flex-col items-center justify-center pointer-events-auto bg-black/40 backdrop-blur-md border border-white/10 p-8 md:p-12 rounded-[2.5rem] shadow-[0_0_50px_rgba(0,0,0,0.8)] mt-[-5vh]">
+                <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-6"
+                    style="text-wrap: balance; text-shadow: 0 4px 30px rgba(0,0,0,0.8);">
+                    We Automate Your Business With AI
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-300 font-light mb-10 max-w-2xl"
+                    style="text-wrap: balance; text-shadow: 0 2px 10px rgba(0,0,0,0.5);">
+                    Custom websites, AI chatbots, and smart automations for local businesses — so you can focus on what
+                    you do best.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center pointer-events-auto w-full sm:w-auto">
+                    <a href="#demos"
+                        class="px-8 py-4 rounded-full font-semibold transition-all duration-300 transform hover:scale-105 shadow-[0_4px_20px_rgba(79,142,247,0.4)]"
+                        style="background-color: #4F8EF7; color: white;">
+                        See Live Demos
+                    </a>
+                    <a href="#contacto"
+                        class="px-8 py-4 rounded-full font-semibold transition-all duration-300 transform hover:scale-105 border-2 border-white text-white hover:bg-white hover:text-black">
+                        Book a Free Call
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-12 left-1/2 transform -translate-x-1/2 z-10">
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- Detailed Services Section -->
+    <section id="servicios" class="bg-[#050505]">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            <div class="text-center mb-20">
+                <h2 class="mb-4">
+                    AI Integration <span class="font-semibold">for your business</span>
+                </h2>
+                <p class="text-gray-400 font-light max-w-3xl mx-auto leading-relaxed">
+                    Cutting-edge technology designed to drive real growth for your company.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Service Card 1: Chatbots -->
+                <div
+                    class="service-card-detailed group relative overflow-hidden flex flex-col items-center text-center !bg-[#1a1a1a] border border-white/5 transition-all duration-300 hover:border-[#4F8EF7]/50 hover:shadow-[0_0_30px_rgba(79,142,247,0.15)] !p-10">
+                    <div
+                        class="mb-6 transform transition-transform duration-300 group-hover:scale-110 text-gray-300 group-hover:text-[#4F8EF7]">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3">AI Chatbots</h3>
+                    <p class="text-[15px] text-gray-400 mb-8 font-light leading-relaxed">
+                        Virtual assistants trained on your data for 24/7 customer support with natural language
+                        processing.
+                    </p>
+                    <button
+                        class="mt-auto w-full px-6 py-3 rounded-full text-sm font-medium border-2 border-[#4F8EF7] text-[#4F8EF7] group-hover:bg-[#4F8EF7] group-hover:text-white transition-all duration-300 flex justify-between items-center"
+                        onclick="togglePreview('chatbot-preview')">
+                        <span>View Chatbot Demo</span>
+                        <span class="toggle-icon">▼</span>
+                    </button>
+
+                    <!-- WhatsApp Chat Demo -->
+                    <div id="chatbot-preview" class="preview-collapsible mt-6 w-full text-left">
+                        <div class="wa-chat-demo">
+                            <!-- WhatsApp Header -->
+                            <div class="wa-header">
+                                <div class="wa-avatar">🤖</div>
+                                <div class="wa-header-info">
+                                    <div class="wa-name">Sincro AI Bot</div>
+                                    <div class="wa-status">● online</div>
+                                </div>
+                                <div class="wa-time-badge">11:03 PM</div>
+                            </div>
+                            <!-- Messages -->
+                            <div class="wa-messages">
+                                <div class="wa-msg wa-msg-out">
+                                    <p>Sorry for the time 😅 but I wanted to book an appointment for tomorrow</p>
+                                    <span class="wa-ts">11:03 PM ✓✓</span>
+                                </div>
+                                <div class="wa-msg wa-msg-in">
+                                    <p>No worries! Our customer service is <strong>24/7</strong> 🌙</p>
+                                    <span class="wa-ts">11:03 PM</span>
+                                </div>
+                                <div class="wa-msg wa-msg-in">
+                                    <p>✅ <strong>Your appointment was successfully booked</strong> for tomorrow at 10:00
+                                        AM. We will send you a reminder!</p>
+                                    <span class="wa-ts">11:03 PM</span>
+                                </div>
+                                <div class="wa-msg wa-msg-out">
+                                    <p>Thank you so much! 🙏</p>
+                                    <span class="wa-ts">11:04 PM ✓✓</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 2: Automatización -->
+                <div
+                    class="service-card-detailed group relative overflow-hidden flex flex-col items-center text-center !bg-[#1a1a1a] border border-white/5 transition-all duration-300 hover:border-[#4F8EF7]/50 hover:shadow-[0_0_30px_rgba(79,142,247,0.15)] !p-10">
+                    <div
+                        class="mb-6 transform transition-transform duration-300 group-hover:scale-110 text-gray-300 group-hover:text-[#4F8EF7]">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3">Workflow Automation</h3>
+                    <p class="text-[15px] text-gray-400 mb-8 font-light leading-relaxed">
+                        We connect your apps (CRM, Email, Slack) to eliminate repetitive tasks and increase
+                        productivity.
+                    </p>
+                    <button
+                        class="mt-auto w-full px-6 py-3 rounded-full text-sm font-medium border-2 border-[#4F8EF7] text-[#4F8EF7] group-hover:bg-[#4F8EF7] group-hover:text-white transition-all duration-300 flex justify-between items-center"
+                        onclick="togglePreview('workflows-preview')">
+                        <span>View Automations Demo</span>
+                        <span class="toggle-icon">▼</span>
+                    </button>
+
+                    <!-- Workflow Diagram -->
+                    <div id="workflows-preview" class="preview-collapsible mt-6 w-full text-left">
+                        <div class="workflow-preview-enhanced">
+                            <div class="workflow-header">
+                                <span class="workflow-title">Automation Workflow</span>
+                                <span class="workflow-status">● Active</span>
+                            </div>
+                            <div class="workflow-steps">
+                                <div class="workflow-step-card">
+                                    <div class="step-number">1</div>
+                                    <div class="step-icon">📧</div>
+                                    <div class="step-name">Gmail</div>
+                                    <div class="step-desc">New email</div>
+                                </div>
+                                <div class="workflow-connector">→</div>
+                                <div class="workflow-step-card">
+                                    <div class="step-number">2</div>
+                                    <div class="step-icon">🤖</div>
+                                    <div class="step-name">AI Process</div>
+                                    <div class="step-desc">AI Analysis</div>
+                                </div>
+                                <div class="workflow-connector">→</div>
+                                <div class="workflow-step-card">
+                                    <div class="step-number">3</div>
+                                    <div class="step-icon">💼</div>
+                                    <div class="step-name">CRM Update</div>
+                                    <div class="step-desc">Lead created</div>
+                                </div>
+                            </div>
+                            <div class="workflow-stats">
+                                <div class="workflow-stat">
+                                    <span class="stat-label">Run today</span>
+                                    <span class="stat-value">247 times</span>
+                                </div>
+                                <div class="workflow-stat">
+                                    <span class="stat-label">Avg time</span>
+                                    <span class="stat-value">1.2s</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+                <!-- Mini Card 1 -->
+                <div
+                    class="service-card-detailed group relative overflow-hidden flex flex-col items-center text-center !bg-[#1a1a1a] border border-white/5 transition-all duration-300 hover:border-[#4F8EF7]/50 hover:shadow-[0_0_30px_rgba(79,142,247,0.15)] !p-8">
+                    <div
+                        class="mb-4 transform transition-transform duration-300 group-hover:scale-110 text-gray-300 group-hover:text-[#4F8EF7]">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Ticket Parsing</h3>
+                    <p class="text-[14px] text-gray-400 font-light leading-relaxed">
+                        Automated data extraction from receipts, support tickets, and unstructured invoices.
+                    </p>
+                </div>
+                <!-- Mini Card 2 -->
+                <div
+                    class="service-card-detailed group relative overflow-hidden flex flex-col items-center text-center !bg-[#1a1a1a] border border-white/5 transition-all duration-300 hover:border-[#4F8EF7]/50 hover:shadow-[0_0_30px_rgba(79,142,247,0.15)] !p-8">
+                    <div
+                        class="mb-4 transform transition-transform duration-300 group-hover:scale-110 text-gray-300 group-hover:text-[#4F8EF7]">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">CRM Sync</h3>
+                    <p class="text-[14px] text-gray-400 font-light leading-relaxed">
+                        Keep your customer relationships organized instantly with real-time bidirectional data syncs.
+                    </p>
+                </div>
+                <!-- Mini Card 3 -->
+                <div
+                    class="service-card-detailed group relative overflow-hidden flex flex-col items-center text-center !bg-[#1a1a1a] border border-white/5 transition-all duration-300 hover:border-[#4F8EF7]/50 hover:shadow-[0_0_30px_rgba(79,142,247,0.15)] !p-8">
+                    <div
+                        class="mb-4 transform transition-transform duration-300 group-hover:scale-110 text-gray-300 group-hover:text-[#4F8EF7]">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Lead Capture</h3>
+                    <p class="text-[14px] text-gray-400 font-light leading-relaxed">
+                        Engage visitors naturally and grab essential contact information through conversational AI.
+                    </p>
+                </div>
+                <!-- Mini Card 4 -->
+                <div
+                    class="service-card-detailed group relative overflow-hidden flex flex-col items-center text-center !bg-[#1a1a1a] border border-white/5 transition-all duration-300 hover:border-[#4F8EF7]/50 hover:shadow-[0_0_30px_rgba(79,142,247,0.15)] !p-8">
+                    <div
+                        class="mb-4 transform transition-transform duration-300 group-hover:scale-110 text-gray-300 group-hover:text-[#4F8EF7]">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Lead Qualification</h3>
+                    <p class="text-[14px] text-gray-400 font-light leading-relaxed">
+                        Instantly score and route promising leads to your sales team based on custom criteria.
+                    </p>
+                </div>
+                <!-- Mini Card 5 -->
+                <div
+                    class="service-card-detailed group relative overflow-hidden flex flex-col items-center text-center !bg-[#1a1a1a] border border-white/5 transition-all duration-300 hover:border-[#4F8EF7]/50 hover:shadow-[0_0_30px_rgba(79,142,247,0.15)] !p-8">
+                    <div
+                        class="mb-4 transform transition-transform duration-300 group-hover:scale-110 text-gray-300 group-hover:text-[#4F8EF7]">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Personal Assistant</h3>
+                    <p class="text-[14px] text-gray-400 font-light leading-relaxed">
+                        A bespoke virtual assistant to manage schedules, draft emails, and track daily tasks.
+                    </p>
+                </div>
+                <!-- Mini Card 6 -->
+                <div
+                    class="service-card-detailed group relative overflow-hidden flex flex-col items-center text-center !bg-[#1a1a1a] border border-white/5 transition-all duration-300 hover:border-[#4F8EF7]/50 hover:shadow-[0_0_30px_rgba(79,142,247,0.15)] !p-8">
+                    <div
+                        class="mb-4 transform transition-transform duration-300 group-hover:scale-110 text-gray-300 group-hover:text-[#4F8EF7]">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Insights & Analytics</h3>
+                    <p class="text-[14px] text-gray-400 font-light leading-relaxed">
+                        Turn raw business data into actionable insights with automated AI reporting layers.
+                    </p>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Demos Section -->
+    <section id="demos" class="bg-[#0a0a0a] border-t border-white/5 py-24">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            <div class="text-center mb-16">
+                <h2 class="tracking-tight mb-4 text-4xl md:text-5xl font-bold">Built for businesses <span
+                        class="font-semibold text-[#4F8EF7]">like yours</span></h2>
+                <p class="text-gray-400 max-w-2xl mx-auto text-lg mt-4">Click any demo to see a real working example</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Demo 1 -->
+                <div
+                    class="service-card-detailed group relative overflow-hidden flex flex-col items-center text-center !bg-[#1a1a1a] border border-white/5 transition-all duration-300 hover:border-[#4F8EF7]/50 hover:shadow-[0_0_30px_rgba(79,142,247,0.15)] !p-10">
+                    <div
+                        class="mb-6 transform transition-transform duration-300 group-hover:scale-110 text-gray-300 group-hover:text-[#4F8EF7]">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M19 8h2a3 3 0 010 6h-2M5 8h14v7a3 3 0 01-3 3H8a3 3 0 01-3-3V8zM4 21h16">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3">Café</h3>
+                    <p class="text-[15px] text-gray-400 mb-8 font-light">Menu, reservations & AI chatbot</p>
+                    <a href="https://cafe-sincroai-demo.netlify.app"
+                        class="mt-auto px-8 py-3 rounded-full text-sm font-medium border-2 border-[#4F8EF7] text-[#4F8EF7] group-hover:bg-[#4F8EF7] group-hover:text-white transition-all duration-300">View
+                        Demo</a>
+                </div>
+                <!-- Demo 2 -->
+                <div
+                    class="service-card-detailed group relative overflow-hidden flex flex-col items-center text-center !bg-[#1a1a1a] border border-white/5 transition-all duration-300 hover:border-[#4F8EF7]/50 hover:shadow-[0_0_30px_rgba(79,142,247,0.15)] !p-10">
+                    <div
+                        class="mb-6 transform transition-transform duration-300 group-hover:scale-110 text-gray-300 group-hover:text-[#4F8EF7]">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <!-- Fork -->
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M7 3v5c0 1.1.9 2 2 2s2-.9 2-2V3M9 3v7M5 3v5c0 1.1.9 2 2 2s2-.9 2-2V3" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 10v11" />
+                            <!-- Knife -->
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M17 3v18M17 3c-1.5 0-3 1.5-3 4v6c0 1.5 1.5 3 3 3" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3">Restaurant</h3>
+                    <p class="text-[15px] text-gray-400 mb-8 font-light">Menu, reservations & AI booking</p>
+                    <a href="https://restaurant-sincroai-demo.netlify.app"
+                        class="mt-auto px-8 py-3 rounded-full text-sm font-medium border-2 border-[#4F8EF7] text-[#4F8EF7] group-hover:bg-[#4F8EF7] group-hover:text-white transition-all duration-300">View
+                        Demo</a>
+                </div>
+                <!-- Demo 3 -->
+                <div
+                    class="service-card-detailed group relative overflow-hidden flex flex-col items-center text-center !bg-[#1a1a1a] border border-white/5 transition-all duration-300 hover:border-[#4F8EF7]/50 hover:shadow-[0_0_30px_rgba(79,142,247,0.15)] !p-10">
+                    <div
+                        class="mb-6 transform transition-transform duration-300 group-hover:scale-110 text-gray-300 group-hover:text-[#4F8EF7]">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3">Yoga Studio</h3>
+                    <p class="text-[15px] text-gray-400 mb-8 font-light">Class schedule & membership info</p>
+                    <a href="https://yogastudio-sincroai-demo.netlify.app"
+                        class="mt-auto px-8 py-3 rounded-full text-sm font-medium border-2 border-[#4F8EF7] text-[#4F8EF7] group-hover:bg-[#4F8EF7] group-hover:text-white transition-all duration-300">View
+                        Demo</a>
+                </div>
+                <!-- Demo 4 -->
+                <div
+                    class="service-card-detailed group relative overflow-hidden flex flex-col items-center text-center !bg-[#1a1a1a] border border-white/5 transition-all duration-300 hover:border-[#4F8EF7]/50 hover:shadow-[0_0_30px_rgba(79,142,247,0.15)] !p-10">
+                    <div
+                        class="mb-6 transform transition-transform duration-300 group-hover:scale-110 text-gray-300 group-hover:text-[#4F8EF7]">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3">Dentist</h3>
+                    <p class="text-[15px] text-gray-400 mb-8 font-light">Appointment booking & FAQ chatbot</p>
+                    <a href="https://dentist-sincroai-demo.netlify.app"
+                        class="mt-auto px-8 py-3 rounded-full text-sm font-medium border-2 border-[#4F8EF7] text-[#4F8EF7] group-hover:bg-[#4F8EF7] group-hover:text-white transition-all duration-300">View
+                        Demo</a>
+                </div>
+                <!-- Demo 5 -->
+                <div
+                    class="service-card-detailed group relative overflow-hidden flex flex-col items-center text-center !bg-[#1a1a1a] border border-white/5 transition-all duration-300 hover:border-[#4F8EF7]/50 hover:shadow-[0_0_30px_rgba(79,142,247,0.15)] !p-10">
+                    <div
+                        class="mb-6 transform transition-transform duration-300 group-hover:scale-110 text-gray-300 group-hover:text-[#4F8EF7]">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3">Cleaning Service</h3>
+                    <p class="text-[15px] text-gray-400 mb-8 font-light">Quote requests & service areas</p>
+                    <a href="https://cleaningservice-sincroai-demo.netlify.app"
+                        class="mt-auto px-8 py-3 rounded-full text-sm font-medium border-2 border-[#4F8EF7] text-[#4F8EF7] group-hover:bg-[#4F8EF7] group-hover:text-white transition-all duration-300">View
+                        Demo</a>
+                </div>
+                <!-- Demo 6 -->
+                <div
+                    class="service-card-detailed group relative overflow-hidden flex flex-col items-center text-center !bg-[#1a1a1a] border border-white/5 transition-all duration-300 hover:border-[#4F8EF7]/50 hover:shadow-[0_0_30px_rgba(79,142,247,0.15)] !p-10">
+                    <div
+                        class="mb-6 transform transition-transform duration-300 group-hover:scale-110 text-gray-300 group-hover:text-[#4F8EF7]">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3">Chiropractor</h3>
+                    <p class="text-[15px] text-gray-400 mb-8 font-light">Patient booking & insurance FAQ</p>
+                    <a href="https://chiropract-sincroai-demo.netlify.app"
+                        class="mt-auto px-8 py-3 rounded-full text-sm font-medium border-2 border-[#4F8EF7] text-[#4F8EF7] group-hover:bg-[#4F8EF7] group-hover:text-white transition-all duration-300">View
+                        Demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="bg-[#050505] border-t border-white/5 py-24">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            <div class="text-center mb-16">
+                <h2 class="tracking-tight mb-4 text-3xl md:text-5xl font-bold">Simple pricing for websites.</h2>
+                <h2 class="tracking-tight text-gray-400 font-light text-2xl md:text-3xl mt-4">Custom quotes for
+                    everything else.</h2>
+            </div>
+
+            <div
+                class="max-w-md mx-auto bg-[#1a1a1a] rounded-[2rem] border border-white/10 overflow-hidden relative group transition-all duration-300 hover:border-[#4F8EF7]/50 hover:shadow-[0_0_40px_rgba(79,142,247,0.15)]">
+                <div class="p-10 flex flex-col items-center text-center">
+                    <div class="mb-6">
+                        <span class="text-6xl font-bold text-white">$99</span>
+                        <span class="text-xl text-gray-400">/month</span>
+                    </div>
+                    <div class="text-lg font-medium text-[#4F8EF7] mb-8">Custom AI Website — everything included</div>
+
+                    <ul class="text-left space-y-4 mb-10 w-full px-4 text-gray-300 text-sm">
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-[#4F8EF7] shrink-0" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>Custom design for your business</li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-[#4F8EF7] shrink-0" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>AI chatbot included</li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-[#4F8EF7] shrink-0" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>Online booking integration</li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-[#4F8EF7] shrink-0" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>Mobile optimized</li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-[#4F8EF7] shrink-0" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>SEO ready</li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-[#4F8EF7] shrink-0" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>Unlimited edits</li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-[#4F8EF7] shrink-0" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>No setup fee</li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-[#4F8EF7] shrink-0" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>Cancel anytime</li>
+                    </ul>
+
+                    <a href="#contacto"
+                        class="w-full py-4 bg-[#4F8EF7] hover:bg-[#3b78de] text-white rounded-full font-semibold transition-colors duration-300 shadow-[0_4px_14px_rgba(79,142,247,0.39)]">Get
+                        Started</a>
+                </div>
+            </div>
+
+            <p class="text-center text-gray-500 mt-10 max-w-xl mx-auto text-sm">
+                All other services (automations, CRM, chatbots) are custom quoted based on your needs.
+            </p>
+        </div>
+
+        <!-- Contact Section -->
+        <section id="contact" class="relative overflow-hidden py-24">
+            <!-- Subtle Grid Background -->
+            <div class="absolute inset-0 opacity-20">
+                <div class="absolute inset-0"
+                    style="background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px); background-size: 50px 50px;">
+                </div>
+            </div>
+
+            <div class="max-w-3xl mx-auto px-6 md:px-12 text-center relative z-10">
+                <h2 class="tracking-tight mb-6 text-4xl md:text-5xl font-bold">
+                    Let's talk about your <span class="font-semibold text-[#4F8EF7]">business</span>
+                </h2>
+                <p class="text-lg md:text-xl text-gray-400 font-light mx-auto mb-12">
+                    Ready to transform your operations with AI? Send us a message and we'll be in touch within 24 hours.
+                </p>
+
+                <form id="contactForm"
+                    class="bg-[#1a1a1a] p-8 md:p-12 rounded-3xl border border-white/10 text-left shadow-[0_0_40px_rgba(0,0,0,0.5)]">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-400 mb-2">Full Name</label>
+                            <input type="text" id="name"
+                                class="w-full bg-[#0a0a0a] border border-white/10 rounded-xl px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-[#4F8EF7] transition-colors"
+                                placeholder="John Doe">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-400 mb-2">Email
+                                Address</label>
+                            <input type="email" id="email"
+                                class="w-full bg-[#0a0a0a] border border-white/10 rounded-xl px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-[#4F8EF7] transition-colors"
+                                placeholder="john@company.com">
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <label for="business" class="block text-sm font-medium text-gray-400 mb-2">Business Name</label>
+                        <input type="text" id="business"
+                            class="w-full bg-[#0a0a0a] border border-white/10 rounded-xl px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-[#4F8EF7] transition-colors"
+                            placeholder="Your Company LLC">
+                    </div>
+
+                    <div class="mb-8">
+                        <label for="message" class="block text-sm font-medium text-gray-400 mb-2">How can we
+                            help?</label>
+                        <textarea id="message" rows="4"
+                            class="w-full bg-[#0a0a0a] border border-white/10 rounded-xl px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-[#4F8EF7] transition-colors resize-none"
+                            placeholder="Tell us about your current challenges..."></textarea>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full bg-[#4F8EF7] hover:bg-[#3b78de] text-white font-semibold py-4 rounded-xl transition-all duration-300 shadow-[0_4px_14px_rgba(79,142,247,0.39)]">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="border-t border-white/5 py-12 bg-[#050505]">
+            <div class="max-w-7xl mx-auto px-6 md:px-12">
+                <div class="flex flex-col items-center gap-6 text-center">
+                    <div class="text-3xl font-bold tracking-tight text-white flex items-center justify-center">
+                        Sincro<span class="text-[#4F8EF7]">AI</span>
+                    </div>
+                    <div class="flex items-center gap-6">
+                        <a href="mailto:aisincro@gmail.com"
+                            class="text-gray-400 hover:text-[#4F8EF7] transition-all transform hover:scale-110"
+                            title="Email">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/sincro.ai" target="_blank"
+                            class="text-gray-400 hover:text-[#4F8EF7] transition-all transform hover:scale-110"
+                            title="Instagram">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.332 3.608 1.308.975.975 1.245 2.242 1.308 3.608.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.063 1.366-.333 2.633-1.308 3.608-.975.975-2.242 1.245-3.608 1.308-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.366-.063-2.633-.333-3.608-1.308-.975-.975-1.245-2.242-1.308-3.608-.058-1.266-.07-1.646-.07-4.85s.012-3.584.07-4.85c.062-1.366.332-2.633 1.308-3.608.975-.975 2.242-1.245 3.608-1.308 1.266-.058 1.646-.07 4.85-.07zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.337 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.351-.2 6.78-2.618 6.98-6.98.058-1.28.072-1.689.072-4.947s-.014-3.667-.072-4.947c-.2-4.359-2.617-6.78-6.98-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="text-sm text-gray-500 font-light mt-4">
+                        &copy; 2026 Sincro AI. All rights reserved.
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+
+
+
+        <!-- Robot Interactions (Loading & Scroll) -->
+        <script src="robot-interactions.js"></script>
+        <script src="preview-toggle.js"></script>
+
+        <!-- Main Script -->
+        <script src="script.js"></script>
+
+        <!-- Contact Form Webhook -->
+        <script>
+                (function () {
+                    const WEBHOOK_URL = 'https://n8n.srv1306548.hstgr.cloud/webhook/954324b8-ac50-4165-8533-dbc06da41cbd';
+
+                    const form = document.getElementById('contactForm');
+                    if (!form) return;
+
+                    // Insert feedback message element right after the submit button
+                    const feedbackEl = document.createElement('p');
+                    feedbackEl.id = 'contactFeedback';
+                    feedbackEl.style.cssText = 'margin-top:16px; font-size:14px; text-align:center; display:none;';
+                    form.appendChild(feedbackEl);
+
+                    form.addEventListener('submit', async function (e) {
+                        e.preventDefault();
+
+                        const nameVal = document.getElementById('name').value.trim();
+                        const emailVal = document.getElementById('email').value.trim();
+                        const businessVal = document.getElementById('business').value.trim();
+                        const messageVal = document.getElementById('message').value.trim();
+
+                        const now = new Date();
+                        const timestamp = now.toLocaleString('en-US', {
+                            year: 'numeric', month: '2-digit', day: '2-digit',
+                            hour: '2-digit', minute: '2-digit', second: '2-digit'
+                        });
+
+                        const payload = {
+                            name: nameVal,
+                            email: emailVal,
+                            business: businessVal,
+                            message: messageVal,
+                            timestamp: timestamp,
+                            source: 'sincroai.net contact form'
+                        };
+
+                        const submitBtn = form.querySelector('button[type="submit"]');
+                        const originalText = submitBtn.textContent;
+                        submitBtn.disabled = true;
+                        submitBtn.textContent = 'Sending...';
+                        feedbackEl.style.display = 'none';
+
+                        try {
+                            const response = await fetch(WEBHOOK_URL, {
+                                method: 'POST',
+                                headers: { 'Content-Type': 'application/json' },
+                                body: JSON.stringify(payload)
+                            });
+
+                            if (!response.ok) throw new Error('Network response was not ok');
+
+                            // Success
+                            feedbackEl.textContent = '\u2705 Message received! We\'ll be in touch within 24 hours.';
+                            feedbackEl.style.color = '#4ade80';
+                            feedbackEl.style.display = 'block';
+
+                            // Clear form fields
+                            document.getElementById('name').value = '';
+                            document.getElementById('email').value = '';
+                            document.getElementById('business').value = '';
+                            document.getElementById('message').value = '';
+
+                        } catch (err) {
+                            // Error
+                            feedbackEl.textContent = 'Something went wrong. Please try again or contact us directly on WhatsApp.';
+                            feedbackEl.style.color = '#f87171';
+                            feedbackEl.style.display = 'block';
+                        } finally {
+                            submitBtn.disabled = false;
+                            submitBtn.textContent = originalText;
+                        }
+                    });
+                })();
+        </script>
+        <!-- Custom n8n-Powered Chat Widget (direct child of body so position:fixed works) -->
+        <div id="n8n-chat-widget" style="position: fixed; bottom: 30px; right: 30px; z-index: 9999;"></div>
+        <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+        <script src="n8n-chat.js"></script>
+
+</body>
+
+</html>
